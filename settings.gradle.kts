@@ -43,7 +43,7 @@ dependencyResolutionManagement {
 
             library("guice", "com.google.inject", "guice").versionRef("guice")
             library("inventoryframework", "com.github.stefvanschie.inventoryframework", "IF").version("0.12.1")
-            library("datafaker", "net.datafaker", "datafaker").version("2.7.0")
+            library("datafaker", "net.datafaker", "datafaker").version("3.0.0")
 
             library("hibernate.core", "org.hibernate.orm", "hibernate-core").versionRef("hibernate")
             library("hikari", "com.zaxxer", "HikariCP").version("7.1.0")
